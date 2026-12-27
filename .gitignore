@@ -6,6 +6,8 @@ out/
 !.env.example
 *.tsbuildinfo
 next-env.d.ts
+# Next.js CLI generates project-specific agent notes during development.
+/AGENTS.md
 *.log
 *.pem
 *.key

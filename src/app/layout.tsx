@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/inter";
 import "./globals.css";
+import { Workspace } from "@/components/Workspace";
 
 export const metadata: Metadata = {
   title: "CloudWise • Cloud cost advisor",
@@ -8,5 +9,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en"><body>{children}</body></html>;
+  return <html lang="en"><body><Workspace>{children}</Workspace></body></html>;
 }

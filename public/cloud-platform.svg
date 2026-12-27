@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" fill="none">
+<defs>
+ <linearGradient id="rim" x1="0" y1="0" x2="1" y2=".2">
+  <stop stop-color="#aedfff"/><stop offset=".39" stop-color="#517dfc"/><stop offset=".52" stop-color="#73d4ff"/><stop offset=".56" stop-color="#2862ee"/><stop offset="1" stop-color="#6adaff"/>
+ </linearGradient>
+ <linearGradient id="face" x2=".8" y2="1">
+  <stop stop-color="#eafaff"/><stop offset=".4" stop-color="#8bd6ff"/><stop offset=".75" stop-color="#599bff"/><stop offset="1" stop-color="#abfaff"/>
+ </linearGradient>
+ <linearGradient id="snow" x1=".25" x2=".75" y2="1">
+  <stop stop-color="white"/><stop offset=".55" stop-color="#effbff"/><stop offset="1" stop-color="#acd9ff"/>
+ </linearGradient>
+ <linearGradient id="side" x1=".3" x2=".7" y2="1">
+  <stop stop-color="white"/><stop offset=".25" stop-color="#cff5ff"/><stop offset=".57" stop-color="#69b1ff"/><stop offset="1" stop-color="#3070fe"/>
+ </linearGradient>
+ <radialGradient id="glow"><stop stop-color="#31e1ff" stop-opacity=".95"/><stop offset="1" stop-color="#81b4ff" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="5"/></filter>
+ <g id="tile">
+  <path d="M-94 0v11q0 5 8 9l74 37q12 6 24 0l74-37q8-4 8-9V0" fill="url(#rim)" stroke="#aadaff"/>
+  <path d="M-86-8-12-45Q0-51 12-45L86-8Q102 0 86 8L12 45Q0 51-12 45L-86 8Q-102 0-86-8Z" fill="url(#face)" stroke="#e7feff" stroke-width="1.7"/>
+  <path d="M-78 2-8-34Q0-38 8-34L78 2M-78 1-8 36Q0 40 8 36L78 1" stroke="#efffff" opacity=".68"/>
+  <path d="m52 32 19-9m6-3 3-1.5" stroke="#9dffff" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <g id="node"><ellipse rx="7" ry="4.5" fill="#28ccff" stroke="#e1faff" stroke-width="1.5"/><ellipse rx="4" ry="2.5" fill="white"/></g>
+ <path id="cloud" d="M-58-24C-77-35-78-72-53-70C-51-99-32-109-13-96C1-87 9-76 14-58C29-59 41-48 46-30C69-17 73 30 44 24Z"/>
+</defs>
+<ellipse cx="190" cy="142" rx="150" ry="114" fill="url(#glow)" opacity=".65"/>
+<g stroke="#d1fcff" stroke-linejoin="round">
+ <path d="M0 116 52 142 129 105M7 186 69 155 123 182M242 119 288 96 333 119M236 183 304 217 359 190M199 165 254 138 344 184M124 193 65 223" opacity=".65"/>
+ <path d="M14 71 118 123M225 82 333 28M151 213 44 267M252 201 342 246" stroke-dasharray="3 4" opacity=".45"/>
+</g>
+<use href="#node" x="52" y="142"/><use href="#node" x="288" y="96"/><use href="#node" x="65" y="223"/><use href="#node" x="304" y="217"/>
+<g transform="translate(175 174)">
+ <ellipse rx="84" ry="38" fill="#102cbe" opacity=".65" filter="url(#blur)" cy="28"/>
+ <use href="#tile" opacity=".72"/>
+ <use href="#tile" y="-21" opacity=".88"/>
+ <use href="#tile" y="-42"/>
+ <ellipse rx="57" ry="16" cy="-37" fill="#1857ed" opacity=".52" filter="url(#blur)" transform="rotate(18)"/>
+</g>
+<g transform="translate(171 133) rotate(-3)">
+ <use href="#cloud" x="17" y="-9" fill="url(#side)" stroke="#d7fbff" stroke-width="1.4"/>
+ <path d="M-59-81Q-54-96-36-105Q-18-114-5-100L21-50L50-37Q86-8 72 12L56 23L0 3Z" fill="url(#side)"/>
+ <use href="#cloud" fill="url(#snow)" stroke="white" stroke-width="1.4"/>
+</g>
+<g stroke="#b1eaff" stroke-width="1.6"><path d="M73 51v14m-7-7h14m165-12v12m-6-6h12M30 199v8m-4-4h8M294 144v10m-5-5h10"/></g>
+<g fill="#d5f7ff"><circle cx="103" cy="30" r="2"/><circle cx="267" cy="74" r="2.5"/><circle cx="53" cy="94" r="2"/><circle cx="255" cy="228" r="2"/></g>
+</svg>

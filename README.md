@@ -41,6 +41,10 @@ Use `POST /api/scenarios` to save a name and workload, `GET /api/scenarios` for 
 and `GET /api/scenarios/{id}` for a shared snapshot. Anyone with the UUID can read its data.
 The database test uses in-memory PostgreSQL to verify grants and persistence across repeated schema runs.
 
+In the dashboard, select a template, edit the workload, and open the cost comparison or elasticity simulator.
+Save two scenarios and open `/compare` to see them together. The [viva guide](docs/viva.md) walks through the code.
+See the verified [estimate request](docs/examples/request.json) and [full JSON response](docs/examples/response.json).
+
 ## Important links
 
 [Repository](https://github.com/Anivaran2006/Cloud_Computing) · [Local health check](http://localhost:3000/health)

@@ -1,0 +1,464 @@
+{
+  "costs": [
+    {
+      "id": "onDemand",
+      "name": "On-demand IaaS",
+      "compute": 10080,
+      "storage": 240,
+      "transfer": 400,
+      "total": 10720
+    },
+    {
+      "id": "reserved",
+      "name": "Reserved IaaS",
+      "compute": 10368,
+      "storage": 240,
+      "transfer": 400,
+      "total": 11008
+    },
+    {
+      "id": "paas",
+      "name": "PaaS",
+      "compute": 9180,
+      "storage": 240,
+      "transfer": 400,
+      "total": 9820
+    },
+    {
+      "id": "saas",
+      "name": "SaaS",
+      "compute": 120000,
+      "storage": 240,
+      "transfer": 400,
+      "total": 120640
+    },
+    {
+      "id": "onPremise",
+      "name": "On-premise",
+      "compute": 19333.33,
+      "storage": 240,
+      "transfer": 400,
+      "total": 19973.33
+    }
+  ],
+  "recommendation": {
+    "service": "PaaS",
+    "deployment": "Public",
+    "costId": "paas",
+    "serviceReason": "You don’t need OS control or campus storage. PaaS has the lowest eligible estimate at ₹9,820/month.",
+    "deploymentReason": "Your data can leave campus, so a public provider can host the whole workload."
+  },
+  "iaas": {
+    "hours": [
+      {
+        "hour": 0,
+        "requests": 32,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 1,
+        "requests": 24,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 2,
+        "requests": 22,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 3,
+        "requests": 18,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 4,
+        "requests": 26,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 5,
+        "requests": 40,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 6,
+        "requests": 84,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 7,
+        "requests": 146,
+        "required": 2,
+        "active": 1,
+        "fixed": 3,
+        "breach": true
+      },
+      {
+        "hour": 8,
+        "requests": 275,
+        "required": 2,
+        "active": 2,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 9,
+        "requests": 390,
+        "required": 3,
+        "active": 2,
+        "fixed": 3,
+        "breach": true
+      },
+      {
+        "hour": 10,
+        "requests": 420,
+        "required": 3,
+        "active": 3,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 11,
+        "requests": 355,
+        "required": 3,
+        "active": 3,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 12,
+        "requests": 260,
+        "required": 2,
+        "active": 2,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 13,
+        "requests": 225,
+        "required": 2,
+        "active": 2,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 14,
+        "requests": 285,
+        "required": 3,
+        "active": 2,
+        "fixed": 3,
+        "breach": true
+      },
+      {
+        "hour": 15,
+        "requests": 335,
+        "required": 3,
+        "active": 3,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 16,
+        "requests": 308,
+        "required": 3,
+        "active": 3,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 17,
+        "requests": 220,
+        "required": 2,
+        "active": 2,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 18,
+        "requests": 158,
+        "required": 2,
+        "active": 2,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 19,
+        "requests": 132,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 20,
+        "requests": 100,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 21,
+        "requests": 82,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 22,
+        "requests": 64,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      },
+      {
+        "hour": 23,
+        "requests": 42,
+        "required": 1,
+        "active": 1,
+        "fixed": 3,
+        "breach": false
+      }
+    ],
+    "breachHours": [
+      7,
+      9,
+      14
+    ],
+    "fixedCost": 17280,
+    "elasticCost": 9360,
+    "idealCost": 10080,
+    "wastePercent": 41.67,
+    "savings": 7920
+  },
+  "paas": {
+    "hours": [
+      {
+        "hour": 0,
+        "requests": 32,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 1,
+        "requests": 24,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 2,
+        "requests": 22,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 3,
+        "requests": 18,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 4,
+        "requests": 26,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 5,
+        "requests": 40,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 6,
+        "requests": 84,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 7,
+        "requests": 146,
+        "required": 2,
+        "active": 1,
+        "fixed": 4,
+        "breach": true
+      },
+      {
+        "hour": 8,
+        "requests": 275,
+        "required": 3,
+        "active": 2,
+        "fixed": 4,
+        "breach": true
+      },
+      {
+        "hour": 9,
+        "requests": 390,
+        "required": 4,
+        "active": 3,
+        "fixed": 4,
+        "breach": true
+      },
+      {
+        "hour": 10,
+        "requests": 420,
+        "required": 4,
+        "active": 4,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 11,
+        "requests": 355,
+        "required": 4,
+        "active": 4,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 12,
+        "requests": 260,
+        "required": 3,
+        "active": 3,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 13,
+        "requests": 225,
+        "required": 3,
+        "active": 3,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 14,
+        "requests": 285,
+        "required": 3,
+        "active": 3,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 15,
+        "requests": 335,
+        "required": 4,
+        "active": 3,
+        "fixed": 4,
+        "breach": true
+      },
+      {
+        "hour": 16,
+        "requests": 308,
+        "required": 3,
+        "active": 3,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 17,
+        "requests": 220,
+        "required": 3,
+        "active": 3,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 18,
+        "requests": 158,
+        "required": 2,
+        "active": 2,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 19,
+        "requests": 132,
+        "required": 2,
+        "active": 2,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 20,
+        "requests": 100,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 21,
+        "requests": 82,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 22,
+        "requests": 64,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      },
+      {
+        "hour": 23,
+        "requests": 42,
+        "required": 1,
+        "active": 1,
+        "fixed": 4,
+        "breach": false
+      }
+    ],
+    "breachHours": [
+      7,
+      8,
+      9,
+      15
+    ],
+    "fixedCost": 17280,
+    "elasticCost": 8460,
+    "idealCost": 9180,
+    "wastePercent": 46.88,
+    "savings": 8820
+  }
+}
