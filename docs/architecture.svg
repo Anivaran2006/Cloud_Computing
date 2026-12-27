@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="928" viewBox="0 0 1600 928" role="img" aria-labelledby="title desc">
+  <title id="title">CloudWise architecture</title>
+  <desc id="desc">The React client and Vercel estimate API share a TypeScript calculation engine. Vercel scenario routes access Supabase PostgreSQL through PostgREST. A cookie identifies a browser's saved list. Anyone with a specific share link can read that scenario.</desc>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; fill: #132c4b; }
+    .heading { font-size: 48px; font-weight: 700; }
+    .panel { fill: white; stroke: #cbd8e7; stroke-width: 2; }
+    .title { font-size: 34px; font-weight: 700; }
+    .subtitle { font-size: 23px; font-weight: 600; }
+    .body { font-size: 23px; fill: #3c536e; }
+    .label { font-size: 20px; font-weight: 700; }
+    .code { font-size: 22px; font-family: Consolas, 'Courier New', monospace; }
+    .blue { fill: #194edb; }
+    .teal { fill: #00766d; }
+    .white { fill: white; }
+    .rule { stroke: #dce5f0; stroke-width: 2; }
+    .icon { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+    .line { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <rect width="1600" height="928" fill="#f6f9fd"/>
+
+  <!-- Document heading -->
+  <rect x="50" y="42" width="66" height="66" rx="17" fill="#2054e9"/>
+  <g transform="translate(58 47)" color="white">
+    <path class="icon" d="M16 41h21a10 10 0 0 0 1-20 14 14 0 0 0-27-1A11 11 0 0 0 16 41Z"/>
+    <path class="icon" d="M18 33v-4m7 4v-8m7 8V21"/>
+  </g>
+  <text x="139" y="91" class="heading">CloudWise architecture</text>
+  <text x="1550" y="84" text-anchor="end" class="body">ABES Cloud Hackathon 2026  /  Problem 2</text>
+
+  <!-- The browser computes estimates locally using the same functions as the API. -->
+  <rect x="50" y="158" width="368" height="520" rx="22" class="panel"/>
+  <g transform="translate(80 194)" color="#194edb" class="icon">
+    <rect x="0" y="0" width="40" height="31" rx="4"/>
+    <path d="M0 10h40M6 5h1m5 0h1M11 22l6-5 6 5 7-6"/>
+  </g>
+  <text x="140" y="221" class="title">Browser</text>
+  <text x="80" y="268" class="subtitle blue">React client</text>
+  <path d="M80 298H388" class="rule"/>
+  <text x="80" y="344" class="subtitle">Workload calculator</text>
+  <text x="80" y="382" class="body">Edit a 24-hour traffic curve</text>
+  <text x="80" y="414" class="body">and see estimates locally.</text>
+  <text x="80" y="472" class="subtitle">Charts and comparisons</text>
+  <text x="80" y="510" class="body">Tailwind CSS and Recharts</text>
+  <text x="80" y="542" class="body">show costs and scaling.</text>
+  <text x="80" y="600" class="subtitle">Shared scenario</text>
+  <text x="80" y="638" class="code blue">/scenario/{id}</text>
+
+  <!-- Next.js application and API -->
+  <rect x="548" y="158" width="504" height="520" rx="22" class="panel"/>
+  <path d="M570 158H1030Q1052 158 1052 180V298H548V180Q548 158 570 158" fill="#16335a"/>
+  <g transform="translate(578 193)" color="white" class="icon">
+    <rect width="39" height="14" rx="3"/>
+    <rect y="21" width="39" height="14" rx="3"/>
+    <path d="M7 7h2m-2 21h2m11-21h11M20 28h11"/>
+  </g>
+  <text x="637" y="221" class="title white">Vercel</text>
+  <text x="578" y="268" class="subtitle white">Next.js on managed hosting (PaaS)</text>
+  <text x="578" y="344" class="subtitle">Static files and serverless functions</text>
+  <text x="578" y="389" class="code blue">POST /api/estimate</text>
+  <text x="578" y="424" class="body">Returns costs, advice and scaling data.</text>
+  <path d="M578 451H1022" class="rule"/>
+  <text x="578" y="489" class="code blue">GET, POST /api/scenarios</text>
+  <text x="578" y="523" class="code blue">GET /api/scenarios/[id]</text>
+  <text x="578" y="558" class="body">The Supabase key stays on the server.</text>
+  <path d="M578 580H1022" class="rule"/>
+  <text x="578" y="616" class="code blue">GET /health</text>
+  <text x="578" y="650" class="body">Reports roll number, problem and commit.</text>
+
+  <!-- Persistent data -->
+  <rect x="1182" y="158" width="368" height="720" rx="22" class="panel"/>
+  <g transform="translate(1212 190)" color="#00766d" class="icon">
+    <ellipse cx="19" cy="7" rx="18" ry="7"/>
+    <path d="M1 7v26a18 7 0 0 0 36 0V7M1 20a18 7 0 0 0 36 0"/>
+  </g>
+  <text x="1271" y="221" class="title">Supabase</text>
+  <text x="1212" y="268" class="subtitle teal">Managed PostgreSQL (PaaS)</text>
+  <path d="M1212 298H1520" class="rule"/>
+  <text x="1212" y="344" class="subtitle">Saved scenarios</text>
+  <text x="1212" y="382" class="body">Each row stores a UUID,</text>
+  <text x="1212" y="414" class="body">name, workload, owner</text>
+  <text x="1212" y="446" class="body">reference and timestamp.</text>
+  <text x="1212" y="504" class="subtitle">Access control</text>
+  <text x="1212" y="542" class="body">Row-level security blocks</text>
+  <text x="1212" y="574" class="body">direct browser access.</text>
+  <text x="1212" y="626" class="body">An HttpOnly cookie links</text>
+  <text x="1212" y="658" class="body">each browser to its list.</text>
+  <rect x="1204" y="701" width="324" height="155" rx="14" fill="#e6f7f3"/>
+  <text x="1226" y="742" class="subtitle teal">Link sharing</text>
+  <text x="1226" y="779" class="body">Anyone with a scenario</text>
+  <text x="1226" y="811" class="body">link can view that entry.</text>
+
+  <!-- Bidirectional network traffic -->
+  <g color="#194edb">
+    <text x="483" y="382" text-anchor="middle" class="label blue">HTTPS</text>
+    <path class="line" d="M434 404H531l-10-9m10 9-10 9M531 433H434l10-9m-10 9 10 9"/>
+  </g>
+  <g color="#00766d">
+    <text x="1117" y="473" text-anchor="middle" class="label teal">PostgREST</text>
+    <path class="line" d="M1068 495H1165l-10-9m10 9-10 9M1165 524H1068l10-9m-10 9 10 9"/>
+  </g>
+
+  <!-- Both layers import the engine at build time. -->
+  <g color="#194edb">
+    <path class="line" stroke-dasharray="6 8" d="M234 744V689M800 744V689"/>
+    <path class="line" d="M226 698l8-9 8 9M792 698l8-9 8 9"/>
+  </g>
+  <rect x="50" y="744" width="1002" height="134" rx="20" fill="#e8efff" stroke="#c2d4ff" stroke-width="2"/>
+  <text x="80" y="799" class="subtitle blue">ABES rates and settings</text>
+  <text x="80" y="839" class="code">src/config/cloudwise.ts</text>
+  <path d="M423 772V850" stroke="#b4c9f5" stroke-width="2"/>
+  <text x="455" y="799" class="subtitle blue">Shared TypeScript engine</text>
+  <text x="745" y="799" class="code">src/lib/estimate.ts</text>
+  <text x="455" y="839" class="body">Both layers use the same rules for costs and scaling.</text>
+</svg>
