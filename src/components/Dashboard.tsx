@@ -7,6 +7,7 @@ import { Area, Bar, CartesianGrid, ComposedChart, ResponsiveContainer, Tooltip, 
 import type { Estimate, Workload } from "@/lib/estimate";
 import { hourLabel, money } from "@/lib/format";
 import { cloudwise as config } from "@/config/cloudwise";
+import { BreakEven } from "./BreakEven";
 
 type Props = { result: Estimate; workload: Workload };
 
@@ -153,6 +154,7 @@ export function Costs({ result, workload }: Props) {
         </div>
         <p className="p-6 leading-6 muted">{recommendation.serviceReason} {recommendation.deploymentReason}</p>
       </section>
+      <BreakEven key={recommendation.costId} result={result} workload={workload} />
       <section className="panel dash-panel leading-6">
         <h2 className="font-semibold mb-3">What’s included</h2>
         <ul className="list-disc pl-5 space-y-2 text-slate-600">

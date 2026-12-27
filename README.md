@@ -44,6 +44,7 @@ The database test uses in-memory PostgreSQL to verify grants and persistence acr
 In the dashboard, select a template, edit the workload, and open the cost comparison or elasticity simulator.
 Save two scenarios and open `/compare` to see them together. The [viva guide](docs/viva.md) walks through the code.
 See the verified [estimate request](docs/examples/request.json) and [full JSON response](docs/examples/response.json).
+Compare cumulative costs on `/costs`. Open a saved scenario, export the report, and choose **Save as PDF**.
 
 ## Important links
 

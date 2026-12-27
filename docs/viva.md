@@ -15,7 +15,7 @@ Run the commands from the repository root with Node.js 24. Source paths below st
 | 5. Saved data | `lib/scenarios.ts` calls Supabase from the server. `saveScenario()` stores inputs, `listScenarios()` filters by a hashed browser token, and `getScenario()` reads one UUID. `components/Library.tsx` recalculates results. | Apply [the schema](../supabase/schema.sql) in Supabase. Save two workloads and open `/compare`. |
 | 6. HTTP routes | `app/api/estimate/route.ts` validates JSON before calculation. `app/health/route.ts` reads the roll number and commit from the environment. | Run the PowerShell example below in another terminal. |
 | 7. Checks | The root `tests/` folder covers calculations, HTTP responses, simulated Supabase calls and an in-memory PostgreSQL schema. | Run `npm test`, `npm run lint` and `npm run typecheck`. Check the live database separately. |
-| 8. Extensions | Any extra view can call `estimate()` in `lib/estimate.ts` for the same workload. | Cross-check the results against `/costs` and the API. |
+| 8. Extensions | `components/BreakEven.tsx` compares cash flows using `lib/break-even.ts`. `components/Report.tsx` prints an A4 snapshot. | Compare SaaS with on-premise on `/costs`. Open a saved scenario and choose Save as PDF in the print dialog. |
 | 9. Release | The [README](../README.md) explains the target architecture and server variables. | Stop the dev server. Run `npm run build` then `npm start`. Check `/health` again. |
 
 ### Check the API against the browser

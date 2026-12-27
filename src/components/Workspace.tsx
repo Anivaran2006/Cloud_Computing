@@ -16,6 +16,7 @@ import { Library } from "./Library";
 import { Simulator } from "./Simulator";
 import { Rules, RateCard } from "./Rules";
 import { Dashboard, Costs } from "./Dashboard";
+import { Report } from "./Report";
 
 const pages = {
   dashboard: ["Dashboard", LayoutDashboard, "An overview of your cloud workload and estimated costs."],
@@ -174,6 +175,7 @@ export function Screen({ view, shared }: { view: View; shared?: Scenario }) {
           )}
         </header>
         {view === "dashboard" && <Dashboard result={result} workload={workload} onReason={() => setDialog("reason")} />}
+        {shared && <Report scenario={shared} />}
         {view === "calculator" && <Calculator name={name} workload={workload} onApply={apply} />}
         {view === "costs" && <Costs result={result} workload={workload} />}
         {view === "simulator" && <Simulator key={name} result={result} workload={workload} />}

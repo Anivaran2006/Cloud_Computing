@@ -1,0 +1,46 @@
+.scenario-report { display: none; }
+
+@media print {
+  @page scenario { size: A4 portrait; margin: 12mm 14mm; }
+
+  /* Scope print layout to a saved scenario. Other pages keep their usual layout. */
+  body:has(.scenario-report) { page: scenario; background: white; }
+  .shell:has(.scenario-report) > :not(.main),
+  .main:has(.scenario-report) > :not(.scenario-report) { display: none; }
+  .shell:has(.scenario-report), .main:has(.scenario-report) { padding: 0; max-width: none; }
+
+  .scenario-report {
+    display: block;
+    color: #182947;
+    font-size: 12px;
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+    print-color-adjust: exact;
+  }
+  .scenario-report header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 7px; border-bottom: 2px solid #2352d6; color: #425670;
+  }
+  .scenario-report header strong { font-size: 19px; letter-spacing: -.04em; color: #2352d6; }
+  .scenario-report h1 {
+    font-size: 24px; line-height: 1.15; font-weight: 700; letter-spacing: -.03em;
+    margin: 13px 0; overflow-wrap: anywhere;
+  }
+  .scenario-report h2 { margin: 17px 0 6px; font-size: 15px; font-weight: 660; }
+  .scenario-report p { margin-top: 6px; }
+  .report-advice { padding: 10px 14px; border-left: 3px solid #057e6c; background: #eff9f6; }
+  .report-advice h2 { color: #036b5c; margin-top: 0; }
+  .scenario-report dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .scenario-report dt { font-size: 11px; color: #425670; }
+  .scenario-report dd { font-size: 14px; font-weight: 630; overflow-wrap: anywhere; }
+  .scenario-report svg { display: block; width: 100%; margin: 8px 0; }
+  .scenario-report table { width: 100%; border-collapse: collapse; }
+  .scenario-report :is(th, td) { padding: 5px 6px; text-align: right; border-bottom: 1px solid #dbe2ec; }
+  .scenario-report th { background: #f0f4fb; color: #3c5373; font-size: 11px; }
+  .scenario-report :is(th, td):first-child { text-align: left; }
+  .report-best { color: #036b5c; background: #eff9f6; font-weight: 650; }
+  .scenario-report footer {
+    margin-top: 17px; padding: 8px 0 0; border-top: 1px solid #b9c6db;
+    text-align: left; font-size: 11px; color: #425670;
+  }
+}
