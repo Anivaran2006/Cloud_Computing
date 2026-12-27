@@ -35,6 +35,12 @@ Set `VERCEL_GIT_COMMIT_SHA` only when simulating a deployed build locally.
 Send a workload to `POST /api/estimate` to get five detailed prices, a recommendation and both scaling traces.
 Run `npm test` to check the boundary cases and `npm run build` for a production build.
 
+For persistence run [the migration](supabase/schema.sql) in the Supabase SQL editor.
+Set `SUPABASE_URL` and `SUPABASE_SECRET_KEY` only on the server. Restart Next.js after changes.
+Use `POST /api/scenarios` to save a name and workload, `GET /api/scenarios` for this browser’s list,
+and `GET /api/scenarios/{id}` for a shared snapshot. Anyone with the UUID can read its data.
+The database test uses in-memory PostgreSQL to verify grants and persistence across repeated schema runs.
+
 ## Important links
 
 [Repository](https://github.com/Anivaran2006/Cloud_Computing) · [Local health check](http://localhost:3000/health)
