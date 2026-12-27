@@ -9,6 +9,8 @@ Compare cloud service models, estimate monthly spending and simulate a day of sc
 ## System parameters
 
 ABES Cloud uses a 70% target, one minimum instance, a one-hour delay and 720 billing hours.
+Change these values and the fictional prices in [the central rate card](src/config/cloudwise.ts).
+The [engine](src/lib/estimate.ts) calculates minimum capacity, checks eligibility, then ranks monthly totals.
 
 ## Technical architecture
 
@@ -29,6 +31,9 @@ The estimate can run in each browser. Concurrent saves put pressure on the datab
 Use Node.js 24. Run `npm ci`, copy `.env.example` to `.env.local`, set `ROLL_NO`, then run `npm run dev`.
 Open http://localhost:3000 and check `GET /health` for the roll number, problem and commit.
 Set `VERCEL_GIT_COMMIT_SHA` only when simulating a deployed build locally.
+
+Send a workload to `POST /api/estimate` to get five detailed prices, a recommendation and both scaling traces.
+Run `npm test` to check the boundary cases and `npm run build` for a production build.
 
 ## Important links
 
